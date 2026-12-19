@@ -18,6 +18,11 @@ I have 5+ years of experience building production web, backend, and mobile appli
 - Architected production **Flutter** mobile and web apps serving **6,000+ users** with Clean Architecture, KYC onboarding, and acquisition funnel analytics.
 - Built a **multi-tenant omnichannel CRM suite** integrating Twenty CRM and Chatwoot via public APIs, signed webhooks, contract tests, and Railway IaC.
 
+## Featured Public Projects
+
+- **[inventory-sync-engine](https://github.com/DanielRojas-hub/inventory-sync-engine)** — FastAPI + PostgreSQL ELT ingestion and reconciliation engine for retail/CPG feeds: HMAC-SHA256 signed webhooks, idempotency, raw event retention, SKU/location harmonization, row-level CSV import, exponential-backoff retries/DLQ, and OSA reconciliation (`Docker` + `GitHub Actions CI` on PostgreSQL 16).
+- **[cat-directory-app](https://github.com/DanielRojas-hub/cat-directory-app)** — Offline-first Flutter app showcasing Clean Architecture, Stale-While-Revalidate (SWR) caching, concurrency control, sustained 60 FPS rendering, automated WCAG AA accessibility tests + physical iOS VoiceOver validation, and APK size optimization.
+
 ## Contact
 
 - **LinkedIn:** [linkedin.com/in/daniel-s-rojas](https://linkedin.com/in/daniel-s-rojas)
