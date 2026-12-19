@@ -20,5 +20,5 @@ I have 5+ years of experience building production web, backend, and mobile appli
 
 ## Contact
 
-- **LinkedIn:** [linkedin.com/in/daniel-rojas-a5496226a](https://linkedin.com/in/daniel-rojas-a5496226a)
+- **LinkedIn:** [linkedin.com/in/daniel-s-rojas](https://linkedin.com/in/daniel-s-rojas)
 - **Email:** [daniel.sre02@gmail.com](mailto:daniel.sre02@gmail.com)
